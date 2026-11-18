@@ -56,12 +56,12 @@ Akiko Inoue, NEC, Japan\
 Tetsu Iwata, Nagoya University, Japan\
 Chenglu Jin, CWI Amsterdam, The Netherlands\
 Bruce M. Kapron, University of Victoria, Canada\
-Seongkwang Kim, Korea University, South Korea\
+Sunyeop Kim, Korea University, South Korea\
 Seulbae Kim, Pohang University of Science and Technology, South Korea\
+Seongkwang Kim, Korea University, South Korea\
 Evangelos Kranakis, Carleton University, Canada\
 Mario Larangeira, Input Output, Japan\
 Hyung Tae Lee, Chung-Ang University, South Korea\
-Sangho Lee, Microsoft Research, USA\
 Olivier Levillain, Télécom SudParis, France\
 Hilder Vitor Lima Pereira, University of Campinas, Brazil\
 Romaric Ludinard, IMT Atlantique, France\
